@@ -208,37 +208,3 @@ Return: boolean
 ```
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-get_half_star_visible-default.PNG" width="290">
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-get_half_star_visible-custom.PNG" width="290">
-
-
-### Outputs
-
-**onClick**: Function (Optional)  
-Callback function for star click event 
-Params: $event
-```html
-<star-rating-comp (onClick)="ctrl.onClick($event)"></star-rating-comp>
-```
-<img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-on_click-counter.PNG" width="290">
-
-**onRatingChange**: Function (Optional)  
-Callback function for rating change event 
-Params: $event
-```html
-<star-rating-comp (onRatingChange)="ctrl.onRatingChange($event)"></star-rating-comp>
-```
-<img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-on_update-2waybinding.PNG" width="290">
-
-**hoverEnabled**: boolean (Optional)  
-An or disable hover interaction. 
-Default: false
-Potions: true, false
-```html
-<star-rating-comp [hoverEnabled]="true"></star-rating-comp>
-```
-
-**onHoverRatingChange**: Function (Optional)  
-Callback function for hoverRating change event 
-Params: $event
-```html
-<star-rating-comp [hoverEnabled]="true" (onHoverRatingChange)="ctrl.onHoverRatingChange($event)"></star-rating-comp>
-```

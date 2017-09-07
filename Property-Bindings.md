@@ -1,25 +1,26 @@
 # List of Property bindings
    
 - [Label modifier](#Label-modifier)
-  - [Label text](#Label-text)
-  - [Label position](#Label-position)
+  - Label text
+  - Label position
 - [Style modifier](#Style-modifier)
-  - [Star type](#Star-type)
-  - [Color](#color)
-  - [Size](#size)
-  - [Space](#space)
-  - [Speed](#speed)
-  - [Direction](#direction)
-  - [Disabled](#disabled)
+  - Star type
+  - Color
+  - Size
+  - Space
+  - Speed
+  - Direction
+  - Disabled
 - [Control modifier](#Control-modifier)
-  - [Rating](#rating)
-  - [Step](#step)
-  - [Number of stars](#number-of-stars)
-  - [Show half stars](#show-half-stars)
-  - [Read only](#Read-only)
-  - [Id](#id)
-  - [getColor](#getColor)
-  - [getHalfStarVisible](#getHalfStarVisible)
+  - Rating
+  - Step
+  - Number of stars
+  - Show half stars
+  - Read only
+  - Id
+  - getColor
+  - getHalfStarVisible
+  - hoverEnabled
  
 ## Label Modifier
 
@@ -208,3 +209,12 @@ Return: boolean
 ```
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-get_half_star_visible-default.PNG" width="290">
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-get_half_star_visible-custom.PNG" width="290">
+
+
+**hoverEnabled**: boolean (Optional)  
+An or disable hover interaction. 
+Default: false
+Potions: true, false
+```html
+<star-rating-comp [hoverEnabled]="true"></star-rating-comp>
+```

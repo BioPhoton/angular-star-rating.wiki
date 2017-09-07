@@ -1,4 +1,4 @@
-# List of Modifiers
+# List of Property bindings
    
 - [Label modifier](#Label-modifier)
   - [Label text](#Label-text)

@@ -5,7 +5,7 @@ As a precondition i consider you have install the package correctly
 In this example i create a simple component that sets up several event bindings for the star rating component. 
 It also logs all emitted data to the view and the browser console.
 
-1. Create a component and use the star rating component int the view wit the provided functions
+1. Create a component and use the star rating component int the view with the provided functions
 
    ```typescript
    // my-rating.component.ts

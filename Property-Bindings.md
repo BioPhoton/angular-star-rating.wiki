@@ -1,9 +1,9 @@
 # List of Property bindings
    
-- [Label modifier](#Label-modifier)
+- [Label modifier](#label-modifier)
   - Label text
   - Label position
-- [Style modifier](#Style-modifier)
+- [Style modifier](#style-modifier)
   - Star type
   - Color
   - Size
@@ -11,7 +11,7 @@
   - Speed
   - Direction
   - Disabled
-- [Control modifier](#Control-modifier)
+- [Control modifier](#control-modifier)
   - Rating
   - Step
   - Number of stars
@@ -161,7 +161,7 @@ Default: 5
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-num_of_stars.PNG" width="290">
 
 **showHalfStars**: boolean (Optional)
-To show half stars or not  
+To show half stars or not **(This is only available in combination with starType svg)**   
 Options: true, false  
 Default: false
 

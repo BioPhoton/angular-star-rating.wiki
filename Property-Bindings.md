@@ -195,7 +195,7 @@ Params: rating, number,numOfStars and staticColor
 Return: color name  
 
 ```html
-<star-rating-comp [getColor]="ctrl.getColor(rating, numOfStars, staticColor)"></star-rating-comp>
+<star-rating-comp [getColor]="getColor"></star-rating-comp>
 ```
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-get_color-function.PNG" width="290">
 
@@ -205,7 +205,7 @@ Params: rating
 Return: boolean 
 
 ```html
-<star-rating-comp [getHalfStarClass]="ctrl.getHalfStarClass(rating)" [rating]="3.2"></star-rating-comp>
+<star-rating-comp [getHalfStarClass]="getHalfStarClass" [rating]="3.2"></star-rating-comp>
 ```
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-get_half_star_visible-default.PNG" width="290">
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-get_half_star_visible-custom.PNG" width="290">

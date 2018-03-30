@@ -19,12 +19,40 @@ export class CustomConfigService extends StarRatingConfigService {
 }
 ```
 
+## Override dependencies
+
 In your module implement the needed providers:
 
 ```typescript 
- providers: [
+@NgModule({
+  imports: [
+    [...]
+    StarRatingModule.forRoot()
+  ],
+  [...]
+  providers: [
     {
       provide: StarRatingConfigService, useClass: CustomConfigService
     }
   ]
+})
+export class AppModule {}
+```
+
+There is also the possibility to override is in the components providers section.
+
+```typescript 
+@Component({
+  selector: 'my-component',
+  template: `
+  <h2>Custom local config</h2>
+  <star-rating-comp></star-rating-comp>`,
+  providers: [
+    {
+      provide: StarRatingConfigService, useClass: CustomLocalConfigService
+    }
+  ]
+})
+export class CustomLocalConfigComponent { 
+}
 ```

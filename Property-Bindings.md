@@ -29,7 +29,7 @@ The text next to the stars.
 Default: undefined  
 
 ```html
-<star-rating-comp [labelText]="'My text!'"></star-rating-comp>
+<star-rating labelText="My text!"></star-rating>
 ```
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-label_text.PNG" width="290">
 
@@ -39,7 +39,7 @@ Options: top, right, bottom, left
 Default: left  
 
 ```html
-<star-rating-comp [labelPosition]="'top'"></star-rating-comp>
+<star-rating labelPosition="top"></star-rating>
 ```
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-label-top.PNG" width="290">
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-label-bottom.PNG" width="290">  
@@ -55,7 +55,7 @@ Options: svg, icon
 Default: svg  
 
 ```html
-<star-rating-comp [starType]="'icon'"></star-rating-comp>
+<star-rating starType="icon"></star-rating>
 ```
 
 **staticColor**: starRatingColor (Optional)  
@@ -64,7 +64,7 @@ Options: default, negative, ok, positive
 Default: undefined  
 
 ```html
-<star-rating-comp [staticColor]="'positive'"></star-rating-comp>
+<star-rating staticColor="positive"></star-rating>
 ```
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-color-default.PNG" width="290">
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-color-positive.PNG" width="290">  
@@ -77,7 +77,7 @@ Options: small, medium, large
 Default: medium  
 
 ```html
-<star-rating-comp [size]="'small'"></star-rating-comp>
+<star-rating size="small"></star-rating>
 ```
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-size-small.PNG" width="290">
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-size-medium.PNG" width="290">
@@ -90,7 +90,7 @@ Options: no, between, around
 Default: no  
 
 ```html
-<star-rating-comp [space]="'around'"></star-rating-comp>
+<star-rating space="around"></star-rating>
 ```
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-spread-false.PNG" width="290">
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-spread-true.PNG" width="290">
@@ -102,7 +102,7 @@ Options: immediately, noticeable, slow
 Default: noticeable  
 
 ```html
-<star-rating-comp [speed]="'slow'"></star-rating-comp>
+<star-rating speed="slow"></star-rating>
 ```
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-animation_speed-immediately.gif" width="290">
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-animation_speed-noticeable.gif" width="290">
@@ -115,7 +115,7 @@ Options: rtl, ltr
 Default: rtl  
 
 ```html
-<star-rating-comp [direction]="'ltr'"></star-rating-comp>
+<star-rating direction="ltr"></star-rating>
 ```
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-direction-rtl.PNG" width="290">
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-direction-ltr.PNG" width="290">
@@ -126,7 +126,7 @@ The click callback is disabled, colors are transparent
 Default: false  
 
 ```html
-<star-rating-comp [disabled]="true"></star-rating-comp>
+<star-rating [disabled]="true"></star-rating>
 ```
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-disabled-false.PNG" width="290">
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-disabled-true.PNG" width="290">
@@ -139,7 +139,7 @@ The actual star rating value
 Default: no  
 
 ```html
-<star-rating-comp [rating]="3"></star-rating-comp>
+<star-rating [rating]="3"></star-rating>
 ```
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-value.PNG" width="290">
 
@@ -148,7 +148,7 @@ The step interval of the control
 Default: 1  
 
 ```html
-<star-rating-comp [step]="0.5"></star-rating-comp>
+<star-rating [step]="0.5"></star-rating>
 ```
 
 **numOfStars**: number (Optional)  
@@ -156,7 +156,7 @@ The possible number of stars to choose from
 Default: 5
 
 ```html
-<star-rating-comp [numOfStars]="6"></star-rating-comp>
+<star-rating [numOfStars]="6"></star-rating>
 ```
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-num_of_stars.PNG" width="290">
 
@@ -166,7 +166,7 @@ Options: true, false
 Default: false
 
 ```html
-<star-rating-comp [showHalfStars]="true"></star-rating-comp>
+<star-rating [showHalfStars]="true"></star-rating>
 ```
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-show_half_stars-false.PNG" width="290">
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-show_half_stars-true.PNG" width="290">  
@@ -176,7 +176,7 @@ The click callback is disabled
 Default: false  
 
 ```html
-<star-rating-comp [readOnly]="true"></star-rating-comp>
+<star-rating [readOnly]="true"></star-rating>
 ```
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-disabled-false.PNG" width="290">
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-disabled-false.PNG" width="290">
@@ -186,7 +186,7 @@ The html id attribute of the star rating
 Default: undefined
 
 ```html
-<star-rating-comp [id]="'my-id'"></star-rating-comp>
+<star-rating id="my-id"></star-rating>
 ```
 
 **getColor**: Function (Optional)  
@@ -195,7 +195,7 @@ Params: rating, number,numOfStars and staticColor
 Return: color name  
 
 ```html
-<star-rating-comp [getColor]="getColor"></star-rating-comp>
+<star-rating [getColor]="getColor"></star-rating>
 ```
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-get_color-function.PNG" width="290">
 
@@ -205,7 +205,7 @@ Params: rating
 Return: boolean 
 
 ```html
-<star-rating-comp [getHalfStarClass]="getHalfStarClass" [rating]="3.2"></star-rating-comp>
+<star-rating [getHalfStarClass]="getHalfStarClass" [rating]="3.2"></star-rating>
 ```
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-get_half_star_visible-default.PNG" width="290">
 <img src="https://raw.githubusercontent.com/BioPhoton/angular-star-rating/master/resources/properties/prop-get_half_star_visible-custom.PNG" width="290">
@@ -216,5 +216,5 @@ An or disable hover interaction.
 Default: false
 Potions: true, false
 ```html
-<star-rating-comp [hoverEnabled]="true"></star-rating-comp>
+<star-rating [hoverEnabled]="true"></star-rating>
 ```

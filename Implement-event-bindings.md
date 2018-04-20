@@ -9,7 +9,7 @@ It also logs all emitted data to the view and the browser console.
 
 1. Create a component and use the star rating component int the view with the provided functions
 
-   ```typescript
+```typescript
    // my-rating.component.ts
 import {
   ClickEvent,
@@ -79,7 +79,7 @@ export class EventBindingsComponent {
     this.onHoverRatingChangeResult = $event;
   };
 }
-   ```
+```
 
 2. Use the created component
    ```html

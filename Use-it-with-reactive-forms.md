@@ -1,5 +1,6 @@
 The angular-star-rating component is very easy to use in reactive forms.
-Just apply the `formControlName` attribute to the star rating component and place it in a `formGroup`
+To do so use the componentselector `star-rating-control`. 
+Then just apply the `formControlName` attribute to the star rating component and place it in a `formGroup`
 
 1. Create a component with a reactive form set up. Also log the actual value of the form to the view.
    ```typescript
@@ -11,7 +12,7 @@ Just apply the `formControlName` attribute to the star rating component and plac
        selector: 'my-form-component',
        template: `    
            <form [formGroup]="form">
-               <star-rating-comp [starType]="'svg'" formControlName="myRatingControl"></star-rating-comp>
+               <star-rating-control [starType]="'svg'" formControlName="myRatingControl"></star-rating-control>
                <pre>{{ form.value | json }}</pre>
            </form>
        `

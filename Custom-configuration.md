@@ -89,7 +89,7 @@ There is also the possibility to override is in the components providers section
   selector: 'my-component',
   template: `
   <h2>Custom local config</h2>
-  <star-rating-comp></star-rating-comp>`,
+  <star-rating></star-rating>`,
   providers: [
     {
       provide: StarRatingConfigService, useClass: CustomLocalConfigService

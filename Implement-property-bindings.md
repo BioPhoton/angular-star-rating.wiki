@@ -15,10 +15,10 @@ In this example i create a simple component that sets up several property bindin
        selector: 'my-property-bindings',
        template: `    
            
-               <star-rating-comp   [starType]="myStarType" 
+               <star-rating   [starType]="myStarType" 
                                    [labelText]="myLabelText"
                                    [getColor]="getColor>                             
-               </star-rating-comp>
+               </star-rating>
        `
    })
    export class MyPropertyBindingsComponent {

@@ -25,7 +25,7 @@ In this example i create a simple component that sets up several property bindin
    
        myStarType:string = 'svg';
        myLabelText:string = 'My text here!';
-       onRatingChangeResult:OnRatingChangeEven;
+       onRatingChangeResult:RatingChangeEven;
    
        getColor(rating: number, numOfStars: number, staticColor: string): string {
         console.log('getColor rating: ', rating, 'numOfStars: ', numOfStars, 'staticColor: ', staticColor);

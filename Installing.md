@@ -42,7 +42,7 @@ As a precondition i consider you have an assets folder that is included in the b
    <!-- app.component.html  -->
   
    ...
-   <star-rating-comp [starType]="'svg'" [rating]="2.63"></star-rating-comp>
+   <star-rating [starType]="'svg'" [rating]="2.63"></star-rating>
    ```
     
 

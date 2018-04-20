@@ -12,7 +12,7 @@ Then just apply the `formControlName` attribute to the star rating component and
        selector: 'my-form-component',
        template: `    
            <form [formGroup]="form">
-               <star-rating-control [starType]="'svg'" formControlName="myRatingControl"></star-rating-control>
+               <star-rating-control formControlName="myRatingControl"></star-rating-control>
                <pre>{{ form.value | json }}</pre>
            </form>
        `

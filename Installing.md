@@ -13,8 +13,6 @@ As a precondition i consider you have an assets folder that is included in the b
 
 1. Import your library in your angular application by running:
    - `$ npm install angular-star-rating --save`
-   or to install a specific version mention it after the @ sign
-   - `$ npm install angular-star-rating@3.0.8 --save`
 2. Copy the images from your `./node_modules/angular-star-rating/assets/images` folder into `./src/assets/images` folder.
 3. Import the `star.rating.scss` file i.e. import it in your `styles.scss` file with `@import '~css-star-rating/scss/star-rating';`
 4. Make sure all files and assets are loaded.

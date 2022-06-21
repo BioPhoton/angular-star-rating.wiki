@@ -8,7 +8,7 @@ After the preconditions you can follow the description for the following options
 
 To adopt the styling over variables you have to use the import the styles and override the variables that aeffect the style you want to change.
 
-1. Import `angular-star-rating.scss` into your project with an import statement `@import "~angular-star-rating/assets/scss/star-rating";`.
+1. Import `angular-star-rating.scss` into your project with an import statement `@import "~css-star-rating/scss/star-rating";`.
 2. Make sure all styles are loaded and applied.
 3. Insert the variable overrides that effect the styling rule you want to change **above** the `@import` statement
 ```css
@@ -22,19 +22,19 @@ $color-default-rating: #ff0 !default;
 
 
 /* Import star-rating styles */
-@import "~angular-star-rating/assets/scss/star-rating";
+@import "~css-star-rating/scss/star-rating";
 ```
 
 # Overriding styling rules
 1. Import `angular-star-rating.scss` or '.css' file into your project.
 2. Make sure all styles are loaded and applied.
-3. Insert the style that override the default once **afer** the other styles
+3. Insert the style that override the default once **after** the other styles
 
 ```css
 /* styles.scss */
 
 /* Import star-rating styles */
-@import "~angular-star-rating/assets/scss/star-rating";
+@import "~css-star-rating/scss/star-rating";
 
 /* Override Colors by using style rules */
 .rating.color-negative .star-container .star {
